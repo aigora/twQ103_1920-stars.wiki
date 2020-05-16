@@ -16,6 +16,13 @@ STARS es una plataforma virtual que nació con una finalidad educativa . En la q
 En esta plataforma podrás crear tu propia cuenta registrándote en nuestra base de datos ; así mismo se podrá ver la cantidad de cursos disponibles , con el número de horas y los créditos que se pueden obtener.
 ***
 
+_**Diagrama de flujo**_
+
+Mostramos el diagrama de flujo general del programa que explica su funcionamiento.
+
+![](https://github.com/aigora/twQ103_1920-stars/blob/master/Diagrama-flujo.png)
+
+
 _**Uso de la plataforma virtual paso a paso**_
 
 A continuación se hará un resumen del funcionamiento de la plataformas y los pasos a seguir 👍 
