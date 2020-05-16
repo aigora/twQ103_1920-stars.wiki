@@ -43,8 +43,20 @@ A continuación se hará un resumen del funcionamiento de la plataformas y los p
 
 4. Luego de acceder a la cuenta , se le mostrará por pantalla otro menú de opciones . A continuación se muestra el menú de opciones , con las opciones elegidas en el orden que se recomienda : 
 ![](https://github.com/aigora/twQ103_1920-stars/blob/master/ejecucion5.png)
-* Opción 2: se muestran los cursos disponibles.
+* Opción 2: Se muestran los cursos disponibles.
 ![](https://github.com/aigora/twQ103_1920-stars/blob/master/ejecucion6.png)
+
+Las asignaturas mostradas son leidas por el fichero asignaturas.txt que previamente se abrió.
+A continuación mostraremos parte del código:
+```````
+while (fscanf(fentrada, "%s %f %f", materias[nAsignaturas].materia, &materias[nAsignaturas].ncreditos, &materias[nAsignaturas].nhoras) != EOF) {
+printf("%s        %.2f       %.2f\n", materias[nAsignaturas].materia, materias[nAsignaturas].ncreditos, materias[nAsignaturas].nhoras);
+nAsignaturas++;		
+}
+fclose(fentrada);
+```````
+Aqui se puede observar el fichero asignaturas.txt.
+![](https://github.com/aigora/twQ103_1920-stars/blob/master/ejecucion10.PNG)
 * Opción 1: Donde se podrá seleccionar los cursos que se quiera cursar y matricularse .
 ![](https://github.com/aigora/twQ103_1920-stars/blob/master/ejecucion7.png)
 * Opción 3 : se muestra un resumen de los datos del usuario con los cursos elegidos .
